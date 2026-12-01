@@ -1,0 +1,27 @@
+# Marimê Confeitaria
+
+> Marimê Confeitaria é uma confeitaria artesanal de mãe e filha (Maria e Michelli) que cria bolos festivos personalizados, bento cakes e docinhos gourmet sob encomenda para celebrações e presentes afetivos em Barueri e região da Grande São Paulo.
+
+Fundada a partir das receitas de família de Dona Maria em 2018 e estruturada profissionalmente por Michelli a partir de 2020 na cozinha de casa, a Marimê Confeitaria consolidou a marca M&M em 2022 unindo técnica de decoração autoral e sabor artesanal sem trocar ingredientes nobres por produção em massa.
+
+O cardápio da Marimê Confeitaria inclui Bolo Festivo & Clássico (15 a 50+ fatias), Bento Cake Personalizado (diâmetro de 10 cm, 1 a 2 fatias, com mensagem escrita à mão), Brigadeiros, Beijinhos & Surpresa de Uva, Caixa de Surpresa Marimê, Pão de Mel com Especiarias e Alfajor Nobre Recheado.
+
+Todas as encomendas são produzidas artesanalmente sob demanda em Barueri, SP, com antecedência mínima de 48 horas. Orçamentos e pedidos são realizados diretamente pelo WhatsApp (11) 92742-7215.
+
+## Páginas principais
+- [Marimê Confeitaria — Página Inicial](https://marime.com/): Apresentação da marca, história, ocasiões atendidas, cardápio artesanal, avaliações reais do Google Maps e perguntas frequentes.
+- [Sobre a Marimê Confeitaria](https://marime.com/sobre.html): História de Maria e Michelli, identidade da marca M&M, diferenciais artesanais e região de atendimento em Barueri e Grande São Paulo.
+
+## Serviços / Produtos
+- [Bolo Festivo & Clássico](https://marime.com/#sabores): Bolos festivos personalizados de 15 a 50+ fatias com massas fofinhas, recheios trufados e decoração autoral.
+- [Bento Cake Personalizado](https://marime.com/#sabores): Mini bolo afetivo de 10 cm (1 a 2 fatias) com mensagem personalizada escrita à mão.
+- [Brigadeiros, Beijinhos & Surpresa de Uva](https://marime.com/#sabores): Docinhos gourmet enrolados à mão para mesas de festa e celebrações.
+- [Presentes & Mimos (Caixa de Surpresa, Pão de Mel e Alfajor)](https://marime.com/#sabores): Opções artesanais pensadas para presentear em datas especiais e eventos.
+
+## Perguntas frequentes
+- [Perguntas Frequentes sobre Encomendas](https://marime.com/#faq): Antecedência mínima de 48 horas, tamanhos disponíveis (15 a 50+ fatias e Bento Cake 10 cm), personalização e atendimento via WhatsApp.
+
+## Opcional
+- [Política de Privacidade](https://marime.com/privacidade.html): Diretrizes de privacidade e tratamento de dados de contato.
+- [Termos de Uso](https://marime.com/termos.html): Condições gerais de uso do site e solicitações de orçamento.
+- [Versão Completa em Markdown (llms-full.txt)](https://marime.com/llms-full.txt): Conteúdo integral da Marimê Confeitaria para leitura direta por sistemas de IA.
